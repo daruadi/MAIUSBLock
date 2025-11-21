@@ -1,0 +1,5 @@
+/build
+/dist
+/lock_logic.py
+/usb_lock_gui.py
+/usb_lock_service.py
